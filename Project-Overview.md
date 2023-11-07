@@ -24,6 +24,9 @@ CAUTION:
 * WE DO NOT SCRAPE THE INSTRUCTIONS 
 * NUTRITIONAL VALUES are sometimes only given in the text description of the recipe
 
+<img width="639" alt="Bildschirmfoto 2023-11-07 um 16 59 46" src="https://github.com/GabrielePfennig/Python-Scraper/assets/115075361/6a047dfb-59e1-4ef2-b462-42e2ca2a35b1">
+
+
 First steps: 
 * Start with scraping the landing/homepage and if it works you may proceed with scraping "Rezepte > Beliebte Rezepte heute" 
 * Programm on our own first and then discuss progress/questions with peers in follow-up 
