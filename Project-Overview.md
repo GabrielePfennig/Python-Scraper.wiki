@@ -9,7 +9,7 @@ https://www.chefkoch.de/
 Relevant criteria that needs to be web scraped:
 * Ingredients 
 * Nutritional values (Python indicator if this data is available or not since some recipes don't display this information) 
-![Bildschirmfoto 2023-11-07 um 15.00.22.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/fcfe6c46-b8e5-4c92-a5ab-727aca6c6855/5eb94536-de70-4a31-9e2f-091092069854/Bildschirmfoto_2023-11-07_um_15.00.22.png)
+<img width="681" alt="Bildschirmfoto 2023-11-07 um 16 55 29" src="https://github.com/GabrielePfennig/Python-Scraper/assets/115075361/f4c8314f-dae9-4ee4-99ef-fa2c361ee00a">
 * Time (Scrape the "Gesamtzeit") 
 * Difficulty level 
 * Review Rating (Python code that only the recipes with high ranking will be listet)
@@ -22,6 +22,9 @@ CAUTION:
 * SERVINGS (maybe use Python Selenium to program types of serving)
 * SUBSCRIPTION (some recipes require subscription)
 * WE DO NOT SCRAPE THE INSTRUCTIONS 
+* NUTRITIONAL VALUES are sometimes only given in the text description of the recipe
 
 First steps: 
-
+* Start with scraping the landing/homepage and if it works you may proceed with scraping "Rezepte > Beliebte Rezepte heute" 
+* Programm on our own first and then discuss progress/questions with peers in follow-up 
+* Take notes while programming (for report) 
