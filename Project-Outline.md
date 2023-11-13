@@ -11,13 +11,16 @@ Status: XXXXXXX
 
 - Identifying the location within the website that contains the desired piece of information 
 - Regular expressions or Beautiful Soup or both 
+Status: XXXXXXX
 
 - QUESTION: Scrape website at multiple points in time? (pg.44)
 - Save data as CSV file 
+Status: XXXXXXX
 
 
 (4. Textual Analysis) 
 Comment/ Review Sections
+Status: XXXXXX
 
 
 
