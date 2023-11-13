@@ -16,6 +16,9 @@ Status: XXXXXXX
 - Save data as CSV file 
 
 
+(4. Textual Analysis) 
+Comment/ Review Sections
+
 
 
 
