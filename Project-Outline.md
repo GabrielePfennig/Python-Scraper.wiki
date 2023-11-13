@@ -1,10 +1,10 @@
 1. Identifying subpages (pg.30-36)
 
-Status: XXXXXXX
+Status: In progress
 
 2. Downloading websitecontent (HTML script) (pg.37-38)             See (02_Request)
 
-Status: XXXXXXX
+Status: In progress
 
 
 3. Extracting website information "Parsing"                        See (03_Parsing)
