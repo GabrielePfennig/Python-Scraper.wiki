@@ -22,7 +22,7 @@ Special cases:
 <img width="590" alt="Bildschirmfoto 2023-11-13 um 17 18 04" src="https://github.com/GabrielePfennig/Python-Scraper/assets/115075361/f9a963d4-92d2-46ee-bfe4-ad0877559727">
 
 
-
+* nutritional values are sometimes embedded in the recipe description and not in a separate box
 
 
 
