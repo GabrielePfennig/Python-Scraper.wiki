@@ -8,7 +8,7 @@ Will the website owner block access for robots?
 
 --> Not directly, but a sign-up pop-up appears when the site is opened
     -->requires a login (QUESTION: DOES IT ALWAYS APPEAR?)
-Solution: Use libraries such as Selenium to work around 
+**Solution: Use libraries such as Selenium to work around (pg. 46-47)**
 
 
 
