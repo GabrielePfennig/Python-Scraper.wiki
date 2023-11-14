@@ -1,11 +1,11 @@
-### Will the website owner block access for robots?
+** Will the website owner block access for robots?**
 
 --> Not directly, but a sign-up pop-up appears when the site is opened
     -->requires a login (QUESTION: DOES IT ALWAYS APPEAR?)
 **Solution: Use libraries such as Selenium to work around (pg. 46-47)**
 
 
-3. Extracting data 
+**3. Extracting data **
 
 * not all ingredients follow the same HTML logic 
 
@@ -17,6 +17,8 @@ Special cases:
 
 
 * Nutrition information is sometimes included in the recipe description rather than in a separate box. Also, sometimes the nutritional values are calculated for one serving, but the amount of ingredients is for 4 servings.  QUESTION: LEAVE OUT NUTRITION VALUES OR ONLY INCLUDE THEM IF THERE ARE SHOWN IN A SEPARATE BOX AND IF NOT "0".
+
+* Nutrition values (calories, proteins etc.) have the same class. How can we distinguish them? (class)
 
 
 
