@@ -1,11 +1,17 @@
-** Will the website owner block access for robots?**
+### 1. Identifying subpages/2. Downloading HTML script <br>
 
---> Not directly, but a sign-up pop-up appears when the site is opened
-    -->requires a login (QUESTION: DOES IT ALWAYS APPEAR?)
-**Solution: Use libraries such as Selenium to work around (pg. 46-47)**
+- the specific links to the recipes are currently saved in a string <br>
+Problem: <br>
+* There are only the last 50 links saved in the string 
+* Rather save it in a list or in a folder such as html_files ?
+* Problems with the URLs as string (format __ instead of //) --> CANT CONTINUE WITH 3. EXTRACTION BECAUSE I CANNOT ACCESS URLS
 
 
-**3. Extracting data **
+
+
+
+
+### 3. Extracting data
 
 * not all ingredients follow the same HTML logic 
 
