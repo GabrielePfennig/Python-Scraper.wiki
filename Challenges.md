@@ -5,7 +5,9 @@ Problem: <br>
 * There are only the last 50 links saved in the string 
 * Rather save it in a list or in a folder such as html_files ?
 * Problems with the URLs as string (format __ instead of //) --> CANT CONTINUE WITH 3. EXTRACTION BECAUSE I CANNOT ACCESS URLS <br>
-I tried to modify the code to correct the format of the URLS but now we only have 48 recipes left !
+I tried to modify the code to correct the format of the URLS but now we only have 48 recipes left ! <br>
+
+Update: If the data is saved in a list it works!
 
 
 
