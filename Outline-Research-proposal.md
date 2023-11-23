@@ -1,4 +1,4 @@
-1. (Brief outline of related literature) | Problem:food waste <br>
+1. Find study relevant to our project | Problem:food waste, how does our idea help <br>
 
 2. Research question       |              I think that in our case it would be a "business idea" <br>
 3. Challenges and Solution <br>
