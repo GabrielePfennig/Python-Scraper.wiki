@@ -1,4 +1,4 @@
-1. (Brief outline of related literature) | I think this is not relevant in our case <br>
+1. (Brief outline of related literature) | Problem:food waste <br>
 
 2. Research question       |              I think that in our case it would be a "business idea" <br>
 3. Challenges and Solution <br>
