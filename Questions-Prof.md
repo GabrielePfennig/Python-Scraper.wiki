@@ -1,6 +1,10 @@
 1. Some pages are not available? Why and what can we do? <br> <br>
 
-2. Should we limit the number of recipes?  E.g. with a loop that stops requesting HTMLs after 20 recipes or continue with the limitation of pages? Limitation of pages: currently 1 page and it still takes a lot of time. 
+Response: include error 301 
+
+2. Should we limit the number of recipes?  E.g. with a loop that stops requesting HTMLs after 20 recipes or continue with the limitation of pages? Limitation of pages: currently 1 page and it still takes a lot of time. <br>
+
+Response: try timeout = 120 
 <br> <br>
 
 3. Dataframe: Final result is supposed to be a table. Excel or CSV? <br> 
