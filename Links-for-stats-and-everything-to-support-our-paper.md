@@ -1,0 +1,5 @@
+[EU Website -food waste](https://food.ec.europa.eu/safety/food-waste_en)
+
+According to [this report](https://food.ec.europa.eu/system/files/2021-04/fw_lib_stud-rep-pol_ec-know-cen_bioeconomy_2021.pdf) from the European Union, citing Caldeira et al, 59.7Mt of food was wasted at the consuming stage in 2019 (or 2018), and that represents 46% of the total food waste of that year
+
+"At the individual consumer level, most experts especially stressed that the lack of planning and management of purchase, storage, preparation and reuse of food and meals is at the heart of the problem. It is rooted in constraints of time and little priority given to food waste reduction behaviors, but also a lack of knowledge and know-how in storage and cooking" Aschemann-Witzel, J.; De Hooge, I.; Amani, P.; Bech-Larsen, T.; Oostindjer, M. Consumer-Related Food Waste: Causes and Potential for Action. Sustainability 2015, 7, 6457-6477. https://doi.org/10.3390/su7066457
