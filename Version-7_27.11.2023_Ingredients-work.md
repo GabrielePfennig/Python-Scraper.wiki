@@ -1,0 +1,4 @@
+We get all the ingredients for a specific recipe. HOWEVER THE QUANTITIES ARE EITHER MISSING OR NOT COMPLETE <br>
+
+Challenge documentation: <br>
+Die Herausforderung beim Extrahieren von Mengenangaben aus Rezepten besteht darin, dass sie oft in unterschiedlichen Formaten und Schreibweisen vorliegen können. In vielen Fällen sind die Mengenangaben nicht standardisiert und können als Text oder mit verschiedenen Einheiten erscheinen.Die Zeilen im HTML, die Mengenangaben enthalten, können vielfältig sein, und es ist schwierig, einen allgemeinen Ansatz zu finden, der für alle Rezepte funktioniert. In Ihrem speziellen Fall könnten die Mengenangaben in verschiedenen HTML-Elementen, Klassen oder Tags vorliegen.
